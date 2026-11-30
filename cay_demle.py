@@ -9,6 +9,7 @@ Lütfen dikkatle takip edin. Sapmalar felaketle sonuçlanabilir.
 import time
 import random
 import sys
+import base64
 
 def yavas_yaz(metin, hiz=0.03):
     for harf in metin:
@@ -38,9 +39,10 @@ def cay_demle():
     yavas_yaz("\n✅ PROTOKOL TAMAMLANDI. Çayınız artık bilimsel olarak onaylanmıştır.")
     yavas_yaz("Uyarı: Bu protokolü takip etmezseniz çayınız sizi terk edebilir.")
     
-    # Gizli not (base64 decode edin)
-    gizli = "Siyasi çay: Herkesin eşit demleme hakkı vardır, ama bazıları daha sıcak su ister."
-    # print(gizli)  # Açıkça yazma, sadece kodda saklı
+    # Gizli not (base64 decode edin, saklı siyasi çay notu)
+    gizli_b64 = "U2l5YXNpIMOnYXk6IEhlcmtlşinIGXFn2l0IGRlbWxlbWUgaGFra8SxIHZhcmTEsXIsIGFtYSBiYXrEsWxhcsSxIGRhaGEgc8SxY2FrIHN1IGlzdGVyLg=="
+    # gizli = base64.b64decode(gizli_b64).decode('utf-8')
+    # print(gizli)  # Açıkça yazma
 
 if __name__ == "__main__":
     try:
